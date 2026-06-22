@@ -1,13 +1,400 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document 1</title>
+  <title>E-sheba - Find Your Doctor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  
-<h1>Este site está disponível no mundo inteiro, não só na minha máquina</h1>
 
-</body>
+<body>
+
+  <header>
+    <div class="container">
+      <a href="#" class="logo">
+        E-<span class="highlighted-text">sheba</span>
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Application</a></li>
+          <li><a href="#">History</a></li>
+        </ul>
+      </nav>
+
+      <div class="session-buttons">
+        <a href="#" class="button-blue-bg">Login</a>
+        <a href="#" class="button-no-bg">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+
+        <div class="hero-section-left">
+          <h1>
+            Find & Search Your <br>
+            <span class="highlighted-text">Favourite</span> Doctor
+          </h1>
+
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Sem velit viverra amet faucibus.
+          </p>
+
+          <form class="search-form">
+
+            <div class="input-group">
+              <img src="/assets/profile-icon.png" alt="Profile icon">
+
+              <select name="doctor" id="doctor">
+                <option value="Doctor's Name" selected hidden>
+                  Doctor's Name
+                </option>
+                <option value="John Doe">John Doe</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <img src="/assets/location-icon.png" alt="Location icon">
+
+              <select name="location" id="location">
+                <option value="Location" selected hidden>
+                  Location
+                </option>
+                <option value="Brasil">Brasil</option>
+              </select>
+            </div>
+
+            <button type="submit" class="button-blue-bg">
+              <img src="/assets/search-icon.png" alt="Search">
+            </button>
+
+          </form>
+        </div>
+
+        <div class="hero-section-right">
+          <img src="/assets/doctor.png" alt="Doctor">
+        </div>
+
+      </div>
+
+      <div class="container-stats">
+        <div class="container">
+        <ul class="stats">
+          <li class="stat-item">
+            <p class="stat-highlighted">24/7</p>
+            <p>Online Support</p>
+          </li>
+
+          <li class="stat-item">
+            <p class="stat-highlighted">100+</p>
+            <p>Doctors</p>
+          </li>
+
+          <li class="stat-item">
+            <p class="stat-highlighted">1M+</p>
+            <p>Active Patients</p>
+          </li>
+        </ul>
+      </div>
+      </div>
+    </section>
+
+    <!-- SPECIALISTS -->
+    <section class="specialists">
+      <div class="container">
+
+        <h2>Our Consulting Specialists</h2>
+
+        <div class="container-boxes">
+
+          <article>
+            <div class="icon-background">
+              <img src="/assets/virus.png" alt="Covid virus">
+            </div>
+
+            <p class="box-title">Covid-19 Test</p>
+
+            <p class="box-description">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Sem velit viverra amet faucibus.
+            </p>
+          </article>
+
+          <article class="selected">
+            <div class="icon-background">
+              <img src="/assets/lungs.png" alt="Lungs">
+            </div>
+
+            <p class="box-title">Heart Lungs</p>
+
+            <p class="box-description">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Sem velit viverra amet faucibus.
+            </p>
+          </article>
+
+          <article>
+            <div class="icon-background">
+              <img src="/assets/suppliment.png" alt="Supplement">
+            </div>
+
+            <p class="box-title">Supplement</p>
+
+            <p class="box-description">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Sem velit viverra amet faucibus.
+            </p>
+          </article>
+
+          <article>
+            <div class="icon-background">
+              <img src="/assets/mental-health.png" alt="Mental Health">
+            </div>
+
+            <p class="box-title">Mental Health</p>
+
+            <p class="box-description">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Sem velit viverra amet faucibus.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- DIFFERENTIALS -->
+    <section class="differentials">
+
+      <div class="container">
+
+        <div class="diferentials-img">
+          <img src="/assets/surgeon.png" alt="Surgeon">
+        </div>
+
+        <div class="diferentials-content">
+
+          <h2>Why You Choose Us?</h2>
+
+          <ul>
+            <li>
+              <img src="/assets/checkmark-icon.png" alt="">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </li>
+
+            <li>
+              <img src="/assets/checkmark-icon.png" alt="">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </li>
+
+            <li>
+              <img src="/assets/checkmark-icon.png" alt="">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </li>
+
+            <li>
+              <img src="/assets/checkmark-icon.png" alt="">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </li>
+
+            <li>
+              <img src="/assets/checkmark-icon.png" alt="">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </li>
+          </ul>
+
+          <button class="learn-more-btn">
+            Learn More
+            <img src="/assets/arrow-blue.png" alt="">
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+
+      <div class="container">
+
+        <div class="testimonials-left">
+
+          <h2>
+            What <span class="highlighted-text">Our Member's</span>
+            Saying About Us
+          </h2>
+
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Sem velit viverra amet faucibus.
+          </p>
+
+          <div>
+            <img src="/assets/people-icon.png" alt="People">
+            <p>100+ Reviews</p>
+          </div>
+
+        </div>
+
+        <div class="testimonials-right">
+
+          <article class="testimonial-card">
+
+            <div id="testimonial-info">
+
+              <div>
+                <img src="/assets/person-icon.png" alt="Jane Cooper">
+
+                <div class="person-info">
+                  <p>Jane Cooper</p>
+                  <p>12/4/2017</p>
+                </div>
+              </div>
+
+              <div class="rating">
+                <img src="/assets/filled-star.png" alt="">
+                <img src="/assets/filled-star.png" alt="">
+                <img src="/assets/filled-star.png" alt="">
+                <img src="/assets/filled-star.png" alt="">
+                <img src="/assets/empty-star.png" alt="">
+              </div>
+
+            </div>
+
+            <p>Ad aute ullamco sunt et pariatur amet quis eiusmod cupidatat et elit dolor esse fugiat. Adipisicing magna sunt amet adipisicing laborum elit laboris esse. Incididunt laboris anim labore eiusmod ad amet enim officia irure labore Lorem deserunt nulla dolor. Irure culpa labore exercitation enim et quis ea culpa elit.</p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- FUTURE HEALTH -->
+    <section class="future-health">
+
+      <div class="container">
+
+        <div class="future-content">
+
+          <h2>
+            The Future of <br>
+            <span class="highlighted-text">Quality Health</span>
+          </h2>
+
+          <div class="container-paragraphs">
+            <p>Ad aute ullamco sunt et pariatur amet quis eiusmod cupidatat et elit dolor esse fugiat. Adipisicing magna sunt amet adipisicing laborum elit laboris esse.</p>
+            <p>Ad aute ullamco sunt et pariatur amet quis eiusmod cupidatat et elit dolor esse fugiat. Adipisicing magna sunt amet adipisicing laborum elit laboris esse.</p>
+            <p>Ad aute ullamco sunt et pariatur amet quis eiusmod cupidatat et elit dolor esse fugiat. Adipisicing magna sunt amet adipisicing laborum elit laboris esse.</p>
+          </div>
+
+          <button class="learn-more-btn">
+            Learn More
+            <img src="/assets/arrow-blue.png" alt="">
+          </button>
+
+        </div>
+
+        <div class="future-img">
+          <img src="/assets/doctor-pacient.png" alt="Doctor with patient">
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+
+      <div class="container container-newsletter">
+
+        <h2>Subscribe To Our Newsletter</h2>
+
+        <form>
+
+          <label for="newsletter-email" class="sr-only">
+            Email
+          </label>
+
+          <input type="email" id="newsletter-email" name="email">
+
+          <button type="submit" class="button-blue-bg">
+            <img src="/assets/arrow-white.png" alt="Send">
+          </button>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <div class="container">
+
+      <div class="footer-content">
+        
+      <div class="footer-about">
+        
+        <h3>E-sheba</h3>
+        
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        </p>
+        
+        <div class="footer-icons">
+          <img src="/assets/facebook.png" alt="Facebook">
+          <img src="/assets/instagram.png" alt="Instagram">
+          <img src="/assets/twitter.png" alt="Twitter">
+        </div>
+        
+      </div>
+      
+      <div class="footer-links">
+        
+        <h3>Useful Links</h3>
+        
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">About Our Team</a></li>
+        </ul>
+        
+      </div>
+      
+      <div class="footer-address">
+        
+        <h3>Address</h3>
+        
+        <img src="/assets/map.png" alt="Map">
+        
+      </div>
+      
+    </div>
+    
+    <hr>
+    
+    <p class="copyright">
+      © 2022 All Rights Reserved
+    </p>
+    
+  </div>
+  </footer>
+
 </html>
